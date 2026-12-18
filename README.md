@@ -19,6 +19,20 @@ npm run preview    # serve the production build locally
 `/dist` is a plain static site: upload it to Netlify, Vercel, Cloudflare Pages, GitHub Pages
 or any web host. It uses relative paths, so it also works from a sub-folder.
 
+### Live on GitHub Pages
+
+The site is live at https://shaikhniall-debug.github.io/ember-and-mane/
+
+To publish changes, run:
+
+```bash
+npm run deploy
+```
+
+This builds the site and pushes `dist/` to the `gh-pages` branch, which GitHub Pages
+serves (**Settings → Pages → Source: Deploy from a branch, `gh-pages` / root**). The live
+site updates a minute or two later. Committing to `main` alone does not update it.
+
 ---
 
 ## Changing the business details
