@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ember & Mane favicon: a burnished brass horseshoe, open end up -->
+  <rect width="64" height="64" rx="14" fill="#2A211C"/>
+  <g fill="none" stroke="#C9A46A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 12C10 25 11.5 41 22 48.5c6 4.2 14 4.2 20 0C52.5 41 54 25 47 12"/>
+    <path d="M25 13.5c-4 11-3 24.5 3.6 29.4 2.4 1.7 5.4 1.7 7.8 0C43 38 44 24.5 40 13.5"/>
+    <path d="M17 12l8 1.5M47 12l-7 1.5"/>
+  </g>
+  <g fill="#C9A46A">
+    <circle cx="19.6" cy="23" r="1.4"/><circle cx="20.4" cy="32" r="1.4"/><circle cx="23.6" cy="40.6" r="1.4"/>
+    <circle cx="44.4" cy="23" r="1.4"/><circle cx="43.6" cy="32" r="1.4"/><circle cx="40.4" cy="40.6" r="1.4"/>
+  </g>
+</svg>
